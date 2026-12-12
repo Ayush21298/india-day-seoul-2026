@@ -1,0 +1,33 @@
+# India Day Seoul 2026
+#
+# Published by GitHub Pages at https://ayushpatel.com/india-day-seoul-2026/ as
+# a project site: the account's main site (ayush21298.github.io) owns the
+# ayushpatel.com domain, and every other repository with Pages enabled is
+# served under /<repository-name>/ on that same domain.
+#
+# The repository must stay named "india-day-seoul-2026": the name is the URL
+# path, and `baseurl` below has to match it.
+
+title: India Day Seoul 2026
+description: >-
+  Pages for India Day Seoul 2026, including the Fun Cinema & VFX Booth.
+author: Ayush Patel
+
+url: https://ayushpatel.com
+baseurl: /india-day-seoul-2026
+
+timezone: Asia/Seoul
+lang: en
+
+# jekyll-sitemap writes /india-day-seoul-2026/sitemap.xml on every build and
+# picks up every HTML page in the repository automatically.
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor/
+  - node_modules/
